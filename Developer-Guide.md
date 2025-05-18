@@ -21,19 +21,10 @@
 2. [Docker开发环境](./Docker-Dev-Setup)
 
 ## API文档
-- [认证API](./Auth-API)
-- [用户API](./User-API)
-- [相册API](./Album-API)
-- [照片API](./Photo-API)
-- [社交API](./Social-API)
+请参考以下链接查看现有的restfulapi接口：
+https://apifox.com/apidoc/shared-a472ed7f-c497-42c9-977f-b67fde9e980d
 
 ## 数据库设计
 - [ER图](./ER-Diagram)
 - [表结构](./Database-Schema)
 - [索引设计](./Database-Indexes)
-
-## 贡献指南
-- [代码规范](./Code-Style)
-- [Git工作流](./Git-Workflow)
-- [提交PR流程](./Pull-Request)
-- [CI/CD流程](./CI-CD-Pipeline)
